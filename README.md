@@ -36,7 +36,6 @@ Free to read online at **[yuvijen.com](https://yuvijen.com)**, no login. Written
 | [Business Analytics with Visualisation](https://business-analytics-with-visualisation.yuvijen.com/) | [Compensation Management](https://compensation-management.yuvijen.com/) | [Personal Effectiveness and Self-Leadership](https://personal-effectiveness-and-self-leadership.yuvijen.com/) | [UGC NET Labour Welfare](https://ugc-net-labour-welfare.yuvijen.com/) |
 | [Business Analytics in Finance](https://business-analytics-in-finance.yuvijen.com/) | | | [IPMAT](https://ipmat.yuvijen.com/) |
 | [Business Analytics for Agriculture](https://business-analytics-for-agriculture.yuvijen.com/) | | | [IPMAT and JIPMAT papers](https://ipmat-qps.yuvijen.com/) |
-| [Business Forecasting with R](https://business-forecasting-with-r.yuvijen.com/) | | | |
 | [R Programming](https://r-programming.yuvijen.com/) | | | |
 | [Data Analytics](https://data-analytics.yuvijen.com/) | | | |
 | [Data Visualisation using Power BI](https://data-visualization-using-power-bi.yuvijen.com/) | | | |
