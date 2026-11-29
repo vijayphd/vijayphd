@@ -14,7 +14,7 @@ Code and material you can clone, run and teach with. The code repositories use s
 | [**ai-for-educators**](https://github.com/vijayphd/ai-for-educators) | Prompt library, installable agent skills and guides for teachers and researchers: course design, assessment, feedback, research writing and OBE documentation |
 | [**awesome-management-research**](https://github.com/vijayphd/awesome-management-research) | Curated methods papers, validated scales, software, data sources and journal checks for management research, every DOI verified |
 | [**pls-sem-in-r**](https://github.com/vijayphd/pls-sem-in-r) | The PLS-SEM companion to sem-in-r with seminr: reliability, HTMT, bootstrapped paths, PLSpredict, mediation, moderation and IPMA |
-| [**hr-metrics-dax-cookbook**](https://github.com/vijayphd/hr-metrics-dax-cookbook) | 50 tested DAX measures for HR dashboards in Power BI, with a star-schema dataset and an expected value for every measure |
+| [**hr-metrics-dax-cookbook**](https://github.com/vijayphd/hr-metrics-dax-cookbook) | 50 DAX measures for HR dashboards in Power BI, with a star-schema dataset and an expected value for every measure |
 | [**decision-science-toolkit**](https://github.com/vijayphd/decision-science-toolkit) | AHP, TOPSIS, decision trees, queueing and transportation in small, tested Python, with six worked business cases |
 | [**people-analytics-projects**](https://github.com/vijayphd/people-analytics-projects) | Five end-to-end HR analytics cases in Python (attrition, pay equity, engagement drivers, workforce planning, recruitment funnel), each with a Colab notebook, plus a Streamlit app |
 | [**sem-in-r**](https://github.com/vijayphd/sem-in-r) | A reviewer-ready SEM workflow in R: EFA, CFA, CR/AVE/HTMT, measurement invariance, bootstrapped mediation, moderation and an auto-filled APA write-up |
@@ -31,15 +31,13 @@ Free to read online at **[yuvijen.com](https://yuvijen.com)**, no login. Written
 | Analytics and data | HR and people | Management | Exam preparation |
 |---|---|---|---|
 | [Business Analytics for Decision Making](https://business-analytics-for-decision-making.yuvijen.com/) | [HR Metrics and Analytics](https://hr-metrics-and-analytics.yuvijen.com/) | [Decision Science](https://decision-science.yuvijen.com/) | [UGC NET Paper 1](https://ugc-net-general-paper-1.yuvijen.com/) |
-| [Business Analytics](https://business-analytics.yuvijen.com/) | [HR Metrics and Dashboards](https://hr-metrics-and-dashboards.yuvijen.com/) | [Business Law](https://business-law.yuvijen.com/) | [UGC NET Management](https://ugc-net-management.yuvijen.com/) |
-| [Advanced Business Analytics](https://advanced-business-analytics.yuvijen.com/) | [Performance Management](https://performance-management.yuvijen.com/) | [Experiential Entrepreneurship](https://experiential-entrepreneurship.yuvijen.com/) | [UGC NET Commerce](https://ugc-net-commerce.yuvijen.com/) |
-| [Business Analytics with Visualisation](https://business-analytics-with-visualisation.yuvijen.com/) | [Compensation Management](https://compensation-management.yuvijen.com/) | [Personal Effectiveness and Self-Leadership](https://personal-effectiveness-and-self-leadership.yuvijen.com/) | [UGC NET Labour Welfare](https://ugc-net-labour-welfare.yuvijen.com/) |
-| [Business Analytics in Finance](https://business-analytics-in-finance.yuvijen.com/) | | | [IPMAT](https://ipmat.yuvijen.com/) |
-| [Business Analytics for Agriculture](https://business-analytics-for-agriculture.yuvijen.com/) | | | [IPMAT and JIPMAT papers](https://ipmat-qps.yuvijen.com/) |
-| [R Programming](https://r-programming.yuvijen.com/) | | | |
-| [Data Analytics](https://data-analytics.yuvijen.com/) | | | |
-| [Data Visualisation using Power BI](https://data-visualization-using-power-bi.yuvijen.com/) | | | |
-| [Data Visualization using Tableau](https://data-visualization-using-tableau.yuvijen.com/) | | | |
+| [Advanced Business Analytics](https://advanced-business-analytics.yuvijen.com/) | [HR Metrics and Dashboards](https://hr-metrics-and-dashboards.yuvijen.com/) | [Business Law](https://business-law.yuvijen.com/) | [UGC NET Management](https://ugc-net-management.yuvijen.com/) |
+| [Business Analytics with Visualisation](https://business-analytics-with-visualisation.yuvijen.com/) | [Performance Management](https://performance-management.yuvijen.com/) | [Experiential Entrepreneurship](https://experiential-entrepreneurship.yuvijen.com/) | [UGC NET Commerce](https://ugc-net-commerce.yuvijen.com/) |
+| [Business Analytics for Agriculture](https://business-analytics-for-agriculture.yuvijen.com/) | [Compensation Management](https://compensation-management.yuvijen.com/) | [Personal Effectiveness and Self-Leadership](https://personal-effectiveness-and-self-leadership.yuvijen.com/) | [UGC NET Labour Welfare](https://ugc-net-labour-welfare.yuvijen.com/) |
+| [R Programming](https://r-programming.yuvijen.com/) | [Agile HR and Employee Experience](https://agile-hr-and-employee-experience.yuvijen.com/) | [Business Environment, Ethics and Governance](https://business-environment-ethics-and-governance.yuvijen.com/) | [UGC NET Paper 1 past papers](https://ugc-net-paper-1-previous-year-question-papers.yuvijen.com/) |
+| [Data Analytics](https://data-analytics.yuvijen.com/) | [Organisational Behaviour and People Analytics](https://organisational-behaviour-and-people-analytics.yuvijen.com/) |  | [IPMAT](https://ipmat.yuvijen.com/) |
+| [Data Visualisation using Power BI](https://data-visualization-using-power-bi.yuvijen.com/) |  |  | [JIPMAT](https://jipmat.yuvijen.com/) |
+| [Data Visualization using Tableau](https://data-visualization-using-tableau.yuvijen.com/) |  |  | [IPMAT and JIPMAT papers](https://ipmat-qps.yuvijen.com/) |
 
 ### Free tools
 
@@ -49,7 +47,7 @@ Free to read online at **[yuvijen.com](https://yuvijen.com)**, no login. Written
 
 ### Background
 
-UGC JRF. NET four times, SET three times. Microsoft Certified: Power BI Data Analyst Associate, and IIM Kozhikode's Professional Certificate Programme in HR Management and Analytics.
+UGC JRF. NET three times, SET three times. Microsoft Certified: Power BI Data Analyst Associate, and IIM Kozhikode's Professional Certificate Programme in HR Management and Analytics.
 
 Working tools: R, Python, Power BI, Tableau, STATA, SPSS, AMOS, Looker Studio.
 
