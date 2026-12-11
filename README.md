@@ -2,7 +2,7 @@
 
 Assistant Professor. I teach HR analytics, business analytics and performance management to MBA and EMBA cohorts, and I publish the teaching material openly instead of keeping it behind a course login.
 
-I came to management from engineering: a B.Tech in electronics and communication, then an MBA in HR and marketing, a spell as an ML Data Associate on Amazon's Alexa team, and a Ph.D. in Management earned as a UGC Junior and Senior Research Fellow.
+I came to management from engineering: a B.Tech in electronics and communication, then an MBA in HR and marketing, a spell as an ML Data Associate on Amazon's Alexa team, and a Ph.D. in Management from the University of Hyderabad (2026), earned as a UGC Junior and Senior Research Fellow.
 
 ### Start here
 
