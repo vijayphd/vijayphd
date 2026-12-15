@@ -1,0 +1,23 @@
+name: sync books
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * 1"   # every Monday
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync_books.py
+      - name: Commit if the table changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Sync the open textbooks table with yuvijen.com"
+          git push

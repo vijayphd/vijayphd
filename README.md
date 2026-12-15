@@ -28,16 +28,23 @@ What performance pressure does to employees, traced down two paths: unethical pr
 
 Free to read online at **[yuvijen.com](https://yuvijen.com)**, no login. Written in Quarto and code-first, so the R and Python in every chapter runs as printed.
 
-| Analytics and data | HR and people | Management | Exam preparation |
-|---|---|---|---|
-| [Business Analytics for Decision Making](https://business-analytics-for-decision-making.yuvijen.com/) | [HR Metrics and Analytics](https://hr-metrics-and-analytics.yuvijen.com/) | [Decision Science](https://decision-science.yuvijen.com/) | [UGC NET Paper 1](https://ugc-net-general-paper-1.yuvijen.com/) |
-| [Advanced Business Analytics](https://advanced-business-analytics.yuvijen.com/) | [HR Metrics and Dashboards](https://hr-metrics-and-dashboards.yuvijen.com/) | [Business Law](https://business-law.yuvijen.com/) | [UGC NET Management](https://ugc-net-management.yuvijen.com/) |
-| [Business Analytics with Visualisation](https://business-analytics-with-visualisation.yuvijen.com/) | [Performance Management](https://performance-management.yuvijen.com/) | [Experiential Entrepreneurship](https://experiential-entrepreneurship.yuvijen.com/) | [UGC NET Commerce](https://ugc-net-commerce.yuvijen.com/) |
-| [Business Analytics for Agriculture](https://business-analytics-for-agriculture.yuvijen.com/) | [Compensation Management](https://compensation-management.yuvijen.com/) | [Personal Effectiveness and Self-Leadership](https://personal-effectiveness-and-self-leadership.yuvijen.com/) | [UGC NET Labour Welfare](https://ugc-net-labour-welfare.yuvijen.com/) |
-| [R Programming](https://r-programming.yuvijen.com/) | [Agile HR and Employee Experience](https://agile-hr-and-employee-experience.yuvijen.com/) | [Business Environment, Ethics and Governance](https://business-environment-ethics-and-governance.yuvijen.com/) | [UGC NET Paper 1 past papers](https://ugc-net-paper-1-previous-year-question-papers.yuvijen.com/) |
-| [Data Analytics](https://data-analytics.yuvijen.com/) | [Organisational Behaviour and People Analytics](https://organisational-behaviour-and-people-analytics.yuvijen.com/) |  | [IPMAT](https://ipmat.yuvijen.com/) |
-| [Data Visualisation using Power BI](https://data-visualization-using-power-bi.yuvijen.com/) |  |  | [JIPMAT](https://jipmat.yuvijen.com/) |
-| [Data Visualization using Tableau](https://data-visualization-using-tableau.yuvijen.com/) |  |  | [IPMAT and JIPMAT papers](https://ipmat-qps.yuvijen.com/) |
+<!-- books:start -->
+| Analytics and data | HR and management | Exam preparation |
+|---|---|---|
+| [Business Analytics for Decision Making](https://business-analytics-for-decision-making.yuvijen.com/) | [Performance Management](https://performance-management.yuvijen.com/) | [UGC NET — General Paper 1](https://ugc-net-general-paper-1.yuvijen.com/) |
+| [R Programming](https://r-programming.yuvijen.com/) | [Personal Effectiveness and Self Leadership](https://personal-effectiveness-and-self-leadership.yuvijen.com/) | [UGC NET — Management](https://ugc-net-management.yuvijen.com/) |
+| [Advanced Business Analytics](https://advanced-business-analytics.yuvijen.com/) | [Compensation Management](https://compensation-management.yuvijen.com/) | [UGC NET — Commerce](https://ugc-net-commerce.yuvijen.com/) |
+| [Business Analytics for Agriculture](https://business-analytics-for-agriculture.yuvijen.com/) | [Experiential Entrepreneurship](https://experiential-entrepreneurship.yuvijen.com/) | [UGC NET — Labour Welfare](https://ugc-net-labour-welfare.yuvijen.com/) |
+| [Decision Science](https://decision-science.yuvijen.com/) | [Business Law](https://business-law.yuvijen.com/) | [UGC NET Paper 1 — Previous Year Papers](https://ugc-net-paper-1-previous-year-question-papers.yuvijen.com/) |
+| [Data Analytics](https://data-analytics.yuvijen.com/) | [Agile HR and Employee Experience](https://agile-hr-and-employee-experience.yuvijen.com/) | [IPMAT — Free Prep Book](https://ipmat.yuvijen.com/) |
+| [Healthcare Analytics](https://healthcare-analytics.yuvijen.com/) | [Business Environment, Ethics and Governance](https://business-environment-ethics-and-governance.yuvijen.com/) | [JIPMAT — Free Prep Book](https://jipmat.yuvijen.com/) |
+| [Data Visualization with Power BI](https://data-visualization-using-power-bi.yuvijen.com/) | [Organisational Behaviour and People Analytics](https://organisational-behaviour-and-people-analytics.yuvijen.com/) | [IPMAT / JIPMAT — Previous Question Papers](https://ipmat-qps.yuvijen.com/) |
+| [Data Visualization with Tableau](https://data-visualization-using-tableau.yuvijen.com/) | [Human Resource Management](https://human-resource-management.yuvijen.com/) |  |
+| [HR Metrics and Dashboards](https://hr-metrics-and-dashboards.yuvijen.com/) |  |  |
+| [HR Metrics and Analytics](https://hr-metrics-and-analytics.yuvijen.com/) |  |  |
+| [Business Analytics with Visualisation](https://business-analytics-with-visualisation.yuvijen.com/) |  |  |
+| [AI in Business Management](https://ai-in-business-management.yuvijen.com/) |  |  |
+<!-- books:end -->
 
 ### Free tools
 
