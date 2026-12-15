@@ -2,8 +2,8 @@
 max_retries = 3
 timeout = 30
 exclude_loopback = true
-# Several large sites block automated checkers with 403 or rate limits; treat those as reachable.
-accept = ["200..=299", "403", "429"]
+# Several large sites block automated checkers (LinkedIn answers 999); treat those as reachable.
+accept = ["200..=299", "403", "429", "999"]
 exclude = [
   "^https://doi\\.org/",          # resolver rate-limits CI runners
   "^https://www\\.scopus\\.com/", # requires a browser session
