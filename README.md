@@ -64,5 +64,5 @@ Teaching starts from data. Students work with real datasets and live dashboards,
 
 - [vijayphd.com](https://vijayphd.com) for my profile, research and teaching
 - [yuvijen.com](https://yuvijen.com) for the books and labs
-- [YouTube](https://www.youtube.com/@Yuvijen) for companion video lectures
+- [YouTube](https://www.youtube.com/@profvijayphd) for companion video lectures
 - [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)
